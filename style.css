@@ -825,3 +825,36 @@ img {
     padding: 12px 16px;
   }
 }
+
+/* --- IMAGE BREAK --- */
+.img-break {
+  position: relative;
+  height: 480px;
+  overflow: hidden;
+}
+
+.img-break img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.img-break__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(20, 6, 6, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.img-break__overlay p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.85);
+  letter-spacing: 0.05em;
+  text-align: center;
+  padding: 0 2rem;
+}
