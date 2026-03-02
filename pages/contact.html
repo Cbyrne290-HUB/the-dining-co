@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact & Reservations — The Dining Co." />
+  <title>Contact — The Dining Co.</title>
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="inner.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__logo">The Dining Co.</a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="../index.html#menu">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="nav__active">Contact</a></li>
+        <li><a href="contact.html" class="nav__cta">Reserve a Table</a></li>
+      </ul>
+      <button class="nav__burger" id="burger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero__inner">
+        <p class="section__label">Reservations & Enquiries</p>
+        <h1 class="page-hero__title">We'd love to<br /><em>welcome you</em></h1>
+        <p class="page-hero__sub">Reserve your table, enquire about private dining or simply get in touch. We look forward to hearing from you.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT INFO -->
+  <section class="contact-info section">
+    <div class="container">
+      <div class="contact-info__grid">
+        <div class="contact-info__card">
+          <div class="contact-info__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.8a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <h3>Phone</h3>
+          <p>Call us directly to make a reservation or ask any questions</p>
+          <a href="tel:+35312345678">+353 1 234 5678</a>
+        </div>
+        <div class="contact-info__card">
+          <div class="contact-info__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <h3>Email</h3>
+          <p>Send us an email and we will get back to you within a few hours</p>
+          <a href="mailto:hello@thediningco.ie">hello@thediningco.ie</a>
+        </div>
+        <div class="contact-info__card">
+          <div class="contact-info__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>Location</h3>
+          <p>14 Merrion Street Upper, Dublin 2, D02 FY22</p>
+          <a href="https://maps.google.com" target="_blank">Get Directions →</a>
+        </div>
+        <div class="contact-info__card">
+          <div class="contact-info__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <h3>Opening Hours</h3>
+          <p>Tuesday — Friday: 5:30pm — 10:30pm</p>
+          <p>Saturday — Sunday: 12:00pm — 10:30pm</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVATION FORM -->
+  <section class="reservation-form section">
+    <div class="container">
+      <div class="reservation-form__inner">
+        <div class="reservation-form__left">
+          <p class="section__label">Book a Table</p>
+          <h2 class="reservation-form__title">Make a reservation</h2>
+          <p class="reservation-form__body">Fill in the form and we will confirm your reservation within a few hours. For same day bookings please call us directly.</p>
+          <div class="reservation-form__notes">
+            <div class="reservation-note">
+              <div class="note-dot note-dot--gold"></div>
+              <span>Reservations confirmed within 2 hours</span>
+            </div>
+            <div class="reservation-note">
+              <div class="note-dot note-dot--gold"></div>
+              <span>Private dining available for groups of 8+</span>
+            </div>
+            <div class="reservation-note">
+              <div class="note-dot note-dot--gold"></div>
+              <span>Dietary requirements catered for on request</span>
+            </div>
+            <div class="reservation-note">
+              <div class="note-dot note-dot--gold"></div>
+              <span>48 hour cancellation policy applies</span>
+            </div>
+          </div>
+        </div>
+        <div class="reservation-form__right">
+          <form class="res-form" id="reservationForm">
+            <div class="form__row">
+              <div class="form__group">
+                <label for="resFirstName">First Name <span>*</span></label>
+                <input type="text" id="resFirstName" placeholder="John" required />
+              </div>
+              <div class="form__group">
+                <label for="resLastName">Last Name <span>*</span></label>
+                <input type="text" id="resLastName" placeholder="Doe" required />
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="form__group">
+                <label for="resEmail">Email Address <span>*</span></label>
+                <input type="email" id="resEmail" placeholder="john@example.com" required />
+              </div>
+              <div class="form__group">
+                <label for="resPhone">Phone Number <span>*</span></label>
+                <input type="tel" id="resPhone" placeholder="+353 87 000 0000" required />
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="form__group">
+                <label for="resDate">Preferred Date <span>*</span></label>
+                <input type="date" id="resDate" required />
+              </div>
+              <div class="form__group">
+                <label for="resTime">Preferred Time <span>*</span></label>
+                <select id="resTime" required>
+                  <option value="" disabled selected>Select a time</option>
+                  <option>5:30pm</option>
+                  <option>6:00pm</option>
+                  <option>6:30pm</option>
+                  <option>7:00pm</option>
+                  <option>7:30pm</option>
+                  <option>8:00pm</option>
+                  <option>8:30pm</option>
+                  <option>9:00pm</option>
+                  <option>9:30pm</option>
+                </select>
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="form__group">
+                <label for="resGuests">Number of Guests <span>*</span></label>
+                <select id="resGuests" required>
+                  <option value="" disabled selected>Select guests</option>
+                  <option>1 Guest</option>
+                  <option>2 Guests</option>
+                  <option>3 Guests</option>
+                  <option>4 Guests</option>
+                  <option>5 Guests</option>
+                  <option>6 Guests</option>
+                  <option>7 Guests</option>
+                  <option>8+ Guests (Private Dining)</option>
+                </select>
+              </div>
+              <div class="form__group">
+                <label for="resOccasion">Occasion</label>
+                <select id="resOccasion">
+                  <option value="" disabled selected>Select occasion</option>
+                  <option>Birthday</option>
+                  <option>Anniversary</option>
+                  <option>Business Dinner</option>
+                  <option>Date Night</option>
+                  <option>Family Celebration</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form__group">
+              <label for="resRequests">Special Requests or Dietary Requirements</label>
+              <textarea id="resRequests" rows="4" placeholder="Let us know about any allergies, dietary requirements or special requests..."></textarea>
+            </div>
+            <div class="form__submit">
+              <button type="submit" class="btn btn--primary btn--full">Request Reservation</button>
+            </div>
+            <div class="form__success" id="resFormSuccess">
+              <div class="note-dot note-dot--green"></div>
+              <p>Reservation request received. We will confirm within 2 hours.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="../index.html" class="nav__logo">The Dining Co.</a>
+          <p>Contemporary Irish cuisine in the heart of the city.</p>
+          <div class="footer__hours">
+            <span>Tue — Fri: 5:30pm — 10:30pm</span>
+            <span>Sat — Sun: 12:00pm — 10:30pm</span>
+          </div>
+        </div>
+        <div class="footer__links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="../index.html#menu">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html">Reservations</a></li>
+          </ul>
+        </div>
+        <div class="footer__contact">
+          <h4>Find Us</h4>
+          <ul>
+            <li>14 Merrion Street Upper</li>
+            <li>Dublin 2, D02 FY22</li>
+            <li><a href="tel:+35312345678">+353 1 234 5678</a></li>
+            <li><a href="mailto:hello@thediningco.ie">hello@thediningco.ie</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2025 The Dining Co. All rights reserved. — Website by <a href="https://cbyrne290-hub.github.io/driven-development" target="_blank">Driven Development</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+  <script src="inner.js"></script>
+</body>
+</html>

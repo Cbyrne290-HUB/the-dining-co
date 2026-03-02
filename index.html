@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Dining Co. — A contemporary dining experience in the heart of the city." />
+  <title>The Dining Co.</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">The Dining Co.</a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="pages/about.html">About</a></li>
+        <li><a href="pages/contact.html">Contact</a></li>
+        <li><a href="pages/contact.html" class="nav__cta">Reserve a Table</a></li>
+      </ul>
+      <button class="nav__burger" id="burger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__tag">Est. 2018 — Dublin City</p>
+      <h1 class="hero__heading">Where Every Meal<br /><em>Becomes a Memory</em></h1>
+      <p class="hero__sub">Contemporary Irish cuisine crafted with locally sourced ingredients, served in an atmosphere of warmth and elegance.</p>
+      <div class="hero__actions">
+        <a href="pages/contact.html" class="btn btn--primary">Reserve a Table</a>
+        <a href="#menu" class="btn btn--ghost">View Menu</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="intro section">
+    <div class="container">
+      <div class="intro__inner">
+        <div class="intro__left">
+          <div class="intro__img-wrap">
+            <div class="intro__img-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.75"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="intro__right">
+          <p class="section__label">Our Philosophy</p>
+          <h2 class="section__title">Food that tells a story</h2>
+          <p class="intro__body">At The Dining Co. we believe that great food is about more than just what's on the plate. It's about the people who grew it, the hands that prepared it and the memories made around the table.</p>
+          <p class="intro__body">Every dish on our menu celebrates the finest seasonal Irish produce, prepared with classical technique and a modern sensibility.</p>
+          <div class="intro__stats">
+            <div class="intro__stat">
+              <strong>6+</strong>
+              <span>Years of Excellence</span>
+            </div>
+            <div class="intro__stat">
+              <strong>100%</strong>
+              <span>Locally Sourced</span>
+            </div>
+            <div class="intro__stat">
+              <strong>4.9★</strong>
+              <span>Guest Rating</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU HIGHLIGHTS -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__label">Seasonal Menu</p>
+        <h2 class="section__title">A taste of what awaits</h2>
+      </div>
+      <div class="menu__tabs">
+        <button class="menu__tab active" data-menu="starters">Starters</button>
+        <button class="menu__tab" data-menu="mains">Mains</button>
+        <button class="menu__tab" data-menu="desserts">Desserts</button>
+      </div>
+      <div class="menu__grid" id="menuGrid">
+        <!-- Starters -->
+        <div class="menu__item" data-category="starters">
+          <div class="menu__item-header">
+            <h3>Seared Scallops</h3>
+            <span class="menu__price">€18</span>
+          </div>
+          <p>Pan seared Atlantic scallops with cauliflower purée, crispy capers and brown butter</p>
+        </div>
+        <div class="menu__item" data-category="starters">
+          <div class="menu__item-header">
+            <h3>Wild Mushroom Velouté</h3>
+            <span class="menu__price">€14</span>
+          </div>
+          <p>Foraged wild mushroom soup with truffle oil, sourdough croutons and chive cream</p>
+        </div>
+        <div class="menu__item" data-category="starters">
+          <div class="menu__item-header">
+            <h3>Connemara Salmon</h3>
+            <span class="menu__price">€16</span>
+          </div>
+          <p>House cured Connemara salmon with dill crème fraîche, pickled cucumber and rye crackers</p>
+        </div>
+        <div class="menu__item" data-category="starters">
+          <div class="menu__item-header">
+            <h3>Burrata & Heritage Tomato</h3>
+            <span class="menu__price">€15</span>
+          </div>
+          <p>Creamy burrata with Wicklow heritage tomatoes, aged balsamic, basil oil and sea salt</p>
+        </div>
+        <!-- Mains -->
+        <div class="menu__item hidden" data-category="mains">
+          <div class="menu__item-header">
+            <h3>Aged Beef Fillet</h3>
+            <span class="menu__price">€42</span>
+          </div>
+          <p>28 day aged Irish beef fillet with truffle pomme purée, roasted shallots and red wine jus</p>
+        </div>
+        <div class="menu__item hidden" data-category="mains">
+          <div class="menu__item-header">
+            <h3>Pan Roasted Turbot</h3>
+            <span class="menu__price">€38</span>
+          </div>
+          <p>Wild turbot with saffron beurre blanc, samphire, baby fennel and Dooncastle oyster emulsion</p>
+        </div>
+        <div class="menu__item hidden" data-category="mains">
+          <div class="menu__item-header">
+            <h3>Wicklow Lamb Rack</h3>
+            <span class="menu__price">€40</span>
+          </div>
+          <p>Herb crusted Wicklow lamb with white bean cassoulet, roasted garlic and rosemary reduction</p>
+        </div>
+        <div class="menu__item hidden" data-category="mains">
+          <div class="menu__item-header">
+            <h3>Wild Mushroom Risotto</h3>
+            <span class="menu__price">€28</span>
+          </div>
+          <p>Carnaroli risotto with foraged mushrooms, aged Parmesan, truffle oil and crispy shallots</p>
+        </div>
+        <!-- Desserts -->
+        <div class="menu__item hidden" data-category="desserts">
+          <div class="menu__item-header">
+            <h3>Valrhona Chocolate Fondant</h3>
+            <span class="menu__price">€14</span>
+          </div>
+          <p>Warm dark chocolate fondant with Madagascan vanilla ice cream and caramelised hazelnuts</p>
+        </div>
+        <div class="menu__item hidden" data-category="desserts">
+          <div class="menu__item-header">
+            <h3>Lemon Tart</h3>
+            <span class="menu__price">€12</span>
+          </div>
+          <p>Classic French lemon tart with Italian meringue, fresh raspberries and raspberry coulis</p>
+        </div>
+        <div class="menu__item hidden" data-category="desserts">
+          <div class="menu__item-header">
+            <h3>Irish Cheese Selection</h3>
+            <span class="menu__price">€16</span>
+          </div>
+          <p>A curated selection of Irish farmhouse cheeses with honeycomb, walnuts and sourdough crackers</p>
+        </div>
+        <div class="menu__item hidden" data-category="desserts">
+          <div class="menu__item-header">
+            <h3>Seasonal Crème Brûlée</h3>
+            <span class="menu__price">€13</span>
+          </div>
+          <p>Classic vanilla crème brûlée with seasonal compote and delicate almond tuile</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience section">
+    <div class="container">
+      <div class="experience__grid">
+        <div class="experience__card">
+          <div class="experience__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+          </div>
+          <h3>Private Dining</h3>
+          <p>Host your next celebration or corporate event in our elegant private dining room, accommodating up to 20 guests.</p>
+        </div>
+        <div class="experience__card">
+          <div class="experience__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+          </div>
+          <h3>Tasting Menu</h3>
+          <p>Experience our seven course chef's tasting menu, a journey through the finest seasonal Irish ingredients available.</p>
+        </div>
+        <div class="experience__card">
+          <div class="experience__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          </div>
+          <h3>Wine Pairing</h3>
+          <p>Our sommelier curates an exceptional wine pairing for every course, sourced from the finest European vineyards.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__label">Guest Reviews</p>
+        <h2 class="section__title">What our guests say</h2>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial__card">
+          <div class="testimonial__stars">★★★★★</div>
+          <p>"Absolutely exceptional from start to finish. The lamb rack was the finest piece of meat I've eaten in years. We'll be back for every anniversary."</p>
+          <strong>— Sarah & Tom O'Brien</strong>
+        </div>
+        <div class="testimonial__card">
+          <div class="testimonial__stars">★★★★★</div>
+          <p>"The tasting menu is an experience unlike any other in Dublin. Every course was a revelation. The service was impeccable and the wine pairing was perfect."</p>
+          <strong>— Michael Brennan</strong>
+        </div>
+        <div class="testimonial__card">
+          <div class="testimonial__stars">★★★★★</div>
+          <p>"We hosted our company dinner here and it was flawless. The private dining room is stunning and the team went above and beyond to make it special."</p>
+          <strong>— Claire Fitzpatrick, Director</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVATION CTA -->
+  <section class="reservation-cta">
+    <div class="container">
+      <div class="reservation-cta__inner">
+        <p class="section__label">Reservations</p>
+        <h2>Ready for an unforgettable evening?</h2>
+        <p>We recommend booking in advance to secure your preferred date and time.</p>
+        <div class="reservation-cta__actions">
+          <a href="pages/contact.html" class="btn btn--primary">Reserve a Table</a>
+          <a href="tel:+35312345678" class="btn btn--ghost">Call Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="index.html" class="nav__logo">The Dining Co.</a>
+          <p>Contemporary Irish cuisine in the heart of the city.</p>
+          <div class="footer__hours">
+            <span>Tue — Fri: 5:30pm — 10:30pm</span>
+            <span>Sat — Sun: 12:00pm — 10:30pm</span>
+          </div>
+        </div>
+        <div class="footer__links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="pages/about.html">About</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+            <li><a href="pages/contact.html">Reservations</a></li>
+          </ul>
+        </div>
+        <div class="footer__contact">
+          <h4>Find Us</h4>
+          <ul>
+            <li>14 Merrion Street Upper</li>
+            <li>Dublin 2, D02 FY22</li>
+            <li><a href="tel:+35312345678">+353 1 234 5678</a></li>
+            <li><a href="mailto:hello@thediningco.ie">hello@thediningco.ie</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2025 The Dining Co. All rights reserved. — Website by <a href="https://cbyrne290-hub.github.io/driven-development" target="_blank">Driven Development</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
